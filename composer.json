@@ -1,7 +1,7 @@
 {
   "name": "zingle-com/php-coding-standard",
   "description": "PHP Coding Standards for Zingle Projects",
-  "type": "library",
+  "type": "phpcodesniffer-standard",
   "license": "MIT",
   "authors": [{
     "name": "Zingle",
